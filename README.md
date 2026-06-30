@@ -1,16 +1,62 @@
-# React + Vite
+# Job Cards React Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that displays job opening cards from top tech companies.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Built using React
+- Uses reusable components
+- Demonstrates the concept of Props
+- Displays job details such as:
+  - Company Name
+  - Job Title
+  - Date Posted
+  - Employment Type (Full Time / Part Time)
+  - Experience Level
+  - Pay Rate
+  - Location
+  - Company Logo
 
-## React Compiler
+## Concepts Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React Functional Components
+- Props
+- Array of Objects
+- map() Function
+- Component Reusability
+- JSX
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+│   └── Card.jsx
+├── App.jsx
+└── index.css
+```
+
+## How It Works
+
+Job data is stored as an array of objects in `App.jsx`. The application uses the `map()` function to iterate through the array and pass data to the `Card` component through props. Each object is rendered as an individual job card.
+
+## Technologies Used
+
+- React
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+## Learning Outcome
+
+This project helped me understand:
+
+- Creating reusable React components
+- Passing data using Props
+- Rendering dynamic content with `map()`
+- Organizing React applications efficiently
+
+## Author
+
+Harsh Tripathi
